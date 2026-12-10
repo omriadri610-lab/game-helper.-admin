@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Admin Bot</title>
+<style>
+body {
+  margin:0;
+  background:#0b1220;
+  color:white;
+  font-family:Arial,sans-serif;
+  text-align:center;
+  padding:20px;
+}
+.panel {
+  max-width:420px;
+  margin:35px auto;
+  padding:25px;
+  background:#17243a;
+  border:1px solid #30415c;
+  border-radius:20px;
+}
+h1 {color:#35e6a0}
+.status {
+  padding:15px;
+  background:#101827;
+  border-radius:12px;
+  margin:20px 0;
+}
+button {
+  width:100%;
+  padding:17px;
+  margin:9px 0;
+  border:0;
+  border-radius:12px;
+  font-size:17px;
+  font-weight:bold;
+}
+.start {background:#16b879;color:white}
+.stop {background:#df4242;color:white}
+.open {background:#426de0;color:white}
+#log {color:#b9c7d9;font-size:13px}
+</style>
+</head>
+<body>
+<div class="panel">
+  <h1>🤖 ADMIN BOT</h1>
+  <p>GAME HELPER CONTROL PANEL</p>
+
+  <div class="status">
+    STATUS: <strong id="status">STOPPED</strong>
+  </div>
+
+  <button class="start" onclick="startBot()">▶ START BOT</button>
+  <button class="stop" onclick="stopBot()">■ STOP BOT</button>
+  <button class="open" onclick="openGame()">🎮 OPEN GAME</button>
+
+  <p id="log">Bot is ready.</p>
+</div>
+
+<script>
+function startBot() {
+  document.getElementById("status").textContent="READY";
+  document.getElementById("log").textContent=
+    "Assistant started. Game connection is not configured.";
+}
+function stopBot() {
+  document.getElementById("status").textContent="STOPPED";
+  document.getElementById("log").textContent="Assistant stopped.";
+}
+function openGame() {
+  window.open("https://game.payboxapp.com/","_blank");
+}
+</script>
+</body>
+</html>
