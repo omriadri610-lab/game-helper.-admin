@@ -1,1 +1,1 @@
-# game-helper.
+# game-helper.admin/
